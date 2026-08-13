@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasemer Dokan - Your Online Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kasemer Dokan</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+                    <li><a href="checkout.html">Checkout</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin/login.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-user"></i>
+                <i class="fas fa-search"></i>
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <img src="https://picsum.photos/seed/phone/200/200" alt="Featured Product" class="hero-product-img">
+            <h1>Discover Amazing Products</h1>
+            <p>Quality you can trust, prices you'll love</p>
+            <a href="products.html" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="timezone-hero">
+        <h1 class="timezone-title">TIME ZONE</h1>
+    </section>
+
+    <section class="categories container">
+        <h2>Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-img" style="background-color: #f0f4ff;">
+                    <i class="fas fa-tshirt category-icon" style="color: #4f46e5;"></i>
+                </div>
+                <h3>Electronics</h3>
+                <a href="products.html" class="btn btn-small">View All</a>
+            </div>
+            <div class="category-card">
+                <div class="category-img" style="background-color: #fef3f2;">
+                    <i class="fas fa-laptop category-icon" style="color: #ef4444;"></i>
+                </div>
+                <h3>Computers</h3>
+                <a href="products.html" class="btn btn-small">View All</a>
+            </div>
+            <div class="category-card">
+                <div class="category-img" style="background-color: #dcfce7;">
+                    <i class="fas fa-shoe-prints category-icon" style="color: #16a34a;"></i>
+                </div>
+                <h3>Fashion</h3>
+                <a href="products.html" class="btn btn-small">View All</a>
+            </div>
+            <div class="category-card">
+                <div class="category-img" style="background-color: #ffedd5;">
+                    <i class="fas fa-home category-icon" style="color: #f59e0b;"></i>
+                </div>
+                <h3>Home & Garden</h3>
+                <a href="products.html" class="btn btn-small">View All</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products container">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://picsum.photos/seed/phone/200/200" alt="Smartphone Pro X">
+                </div>
+                <h3>Smartphone Pro X</h3>
+                <p class="price">$799.99</p>
+                <button class="btn btn-add" onclick="addToCart('Smartphone Pro X', 799.99)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://picsum.photos/seed/headphones/200/200" alt="Wireless Headphones">
+                </div>
+                <h3>Wireless Headphones</h3>
+                <p class="price">$249.99</p>
+                <button class="btn btn-add" onclick="addToCart('Wireless Headphones', 249.99)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://picsum.photos/seed/camera/200/200" alt="Camera Z300">
+                </div>
+                <h3>Camera Z300</h3>
+                <p class="price">$599.99</p>
+                <button class="btn btn-add" onclick="addToCart('Camera Z300', 599.99)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://picsum.photos/seed/console/200/200" alt="Gaming Console">
+                </div>
+                <h3>Gaming Console</h3>
+                <p class="price">$499.99</p>
+                <button class="btn btn-add" onclick="addToCart('Gaming Console', 499.99)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="deals container">
+        <h2>Best Deals</h2>
+        <div class="deal-grid">
+            <div class="deal-card">
+                <h3>Summer Sale</h3>
+                <p>Up to 50% off on selected items</p>
+                <a href="products.html" class="btn btn-primary">Shop Sale</a>
+            </div>
+            <div class="deal-card">
+                <h3>New Arrivals</h3>
+                <p>Check out the latest products</p>
+                <a href="products.html" class="btn btn-primary">Explore</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Kasemer Dokan</h3>
+                    <p>Your one-stop shop for all your needs. Quality products, unbeatable prices.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kasemer Dokan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

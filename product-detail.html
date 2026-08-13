@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - Kasemer Dokan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kasemer Dokan</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+                    <li><a href="checkout.html">Checkout</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin/login.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-user"></i>
+                <i class="fas fa-search"></i>
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <p><a href="index.html">Home</a> / <a href="products.html">Products</a> / Smartphone Pro X</p>
+        </div>
+    </section>
+
+    <section class="product-detail container">
+        <div class="product-detail-grid">
+            <div class="product-detail-img">
+                <div class="main-img">
+                    <img src="https://picsum.photos/seed/phone/500/500" alt="Smartphone Pro X">
+                </div>
+                <div class="thumbnail-grid">
+                    <div class="thumb"><img src="https://picsum.photos/seed/phone/80/80" alt="Thumbnail 1"></div>
+                    <div class="thumb"><img src="https://picsum.photos/seed/phone/80/80" alt="Thumbnail 2"></div>
+                    <div class="thumb"><img src="https://picsum.photos/seed/phone/80/80" alt="Thumbnail 3"></div>
+                </div>
+            </div>
+            <div class="product-detail-info">
+                <h1>Smartphone Pro X</h1>
+                <div class="rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                    <span>(128 reviews)</span>
+                </div>
+                <p class="price">$799.99</p>
+                <p class="description">The Smartphone Pro X features a 6.7-inch OLED display, Snapdragon 8 Gen 2 processor, 12GB RAM, 256GB storage, and a triple-camera system with 108MP main sensor. Perfect for productivity and entertainment.</p>
+                <div class="color-options">
+                    <h4>Color: <span class="selected-color">Midnight Black</span></h4>
+                    <div class="colors">
+                        <div class="color black"></div>
+                        <div class="color silver"></div>
+                        <div class="color blue"></div>
+                    </div>
+                </div>
+                <div class="quantity-selector">
+                    <h4>Quantity</h4>
+                    <div class="qty-controls">
+                        <button class="qty-btn" onclick="decreaseQty()">-</button>
+                        <input type="number" id="qty-input" value="1" min="1" max="10">
+                        <button class="qty-btn" onclick="increaseQty()">+</button>
+                    </div>
+                </div>
+                <div class="action-buttons">
+                    <button class="btn btn-primary btn-add" onclick="addToCart('Smartphone Pro X', 799.99)">Add to Cart</button>
+                    <button class="btn btn-secondary" onclick="buyNow('Smartphone Pro X', 799.99)">Buy Now</button>
+                </div>
+                <div class="product-meta">
+                    <p><strong>SKU:</strong> SPX-2024-BLK</p>
+                    <p><strong>Brand:</strong> Kasemer Dokan</p>
+                    <p><strong>In Stock:</strong> Yes</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-tabs">
+            <div class="tab-nav">
+                <button class="tab-btn active" onclick="openTab('description')">Description</button>
+                <button class="tab-btn" onclick="openTab('specifications')">Specifications</button>
+                <button class="tab-btn" onclick="openTab('reviews')">Reviews (128)</button>
+            </div>
+            <div class="tab-content">
+                <div id="description" class="tab-pane active">
+                    <p>The Smartphone Pro X is our most advanced smartphone yet, designed for users who demand the best in performance, photography, and display quality.</p>
+                    <ul>
+                        <li>6.7-inch OLED display with 120Hz refresh rate</li>
+                        <li>Snapdragon 8 Gen 2 processor</li>
+                        <li>12GB RAM / 256GB storage</li>
+                        <li>108MP triple camera system</li>
+                        <li>5000mAh battery with fast charging</li>
+                        <li>5G connectivity</li>
+                    </ul>
+                </div>
+                <div id="specifications" class="tab-pane">
+                    <table class="spec-table">
+                        <tr><th>Display</th><td>6.7 inch OLED, 120Hz</td></tr>
+                        <tr><th>Processor</th><td>Snapdragon 8 Gen 2</td></tr>
+                        <tr><th>RAM</th><td>12GB</td></tr>
+                        <tr><th>Storage</th><td>256GB</td></tr>
+                        <tr><th>Battery</th><td>5000mAh</td></tr>
+                        <tr><th>Camera</th><td>108MP + 12MP + 8MP</td></tr>
+                        <tr><th>OS</th><td>Android 14</td></tr>
+                    </table>
+                </div>
+                <div id="reviews" class="tab-pane">
+                    <div class="review-summary">
+                        <h3>4.5 out of 5 stars (128 reviews)</h3>
+                        <div class="review-breakdown">
+                            <div class="review-row"><span>5 stars</span><div class="progress"><div class="progress-bar" style="width: 80%"></div></div><span>102</span></div>
+                            <div class="review-row"><span>4 stars</span><div class="progress"><div class="progress-bar" style="width: 15%"></div></div><span>19</span></div>
+                            <div class="review-row"><span>3 stars</span><div class="progress"><div class="progress-bar" style="width: 3%"></div></div><span>4</span></div>
+                            <div class="review-row"><span>2 stars</span><div class="progress"><div class="progress-bar" style="width: 1%"></div></div><span>2</span></div>
+                            <div class="review-row"><span>1 star</span><div class="progress"><div class="progress-bar" style="width: 1%"></div></div><span>1</span></div>
+                        </div>
+                    </div>
+                    <div class="review-list">
+                        <div class="review">
+                            <div class="review-header">
+                                <strong>John D.</strong>
+                                <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            </div>
+                            <p>Absolutely love this phone! The camera quality is amazing and the battery lasts all day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="related-products container">
+            <h2>You May Also Like</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img"><img src="https://picsum.photos/seed/tablet/200/200" alt="Tablet Pro 12"></div>
+                    <h3>Tablet Pro 12</h3>
+                    <p class="price">$599.99</p>
+                    <button class="btn btn-add" onclick="addToCart('Tablet Pro 12', 599.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="https://picsum.photos/seed/smartwatch/200/200" alt="Smart Watch Series 8"></div>
+                    <h3>Smart Watch Series 8</h3>
+                    <p class="price">$399.99</p>
+                    <button class="btn btn-add" onclick="addToCart('Smart Watch Series 8', 399.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img"><img src="https://picsum.photos/seed/charger/200/200" alt="Wireless Charger"></div>
+                    <h3>Wireless Charger</h3>
+                    <p class="price">$49.99</p>
+                    <button class="btn btn-add" onclick="addToCart('Wireless Charger', 49.99)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Kasemer Dokan</h3>
+                    <p>Your one-stop shop for all your needs. Quality products, unbeatable prices.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kasemer Dokan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

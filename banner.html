@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banner Cards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      padding: 20px;
+    }
+
+    .banner-container {
+      display: flex;
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .banner-card {
+      flex: 1;
+      min-width: 300px;
+      height: 280px;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 20px 40px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    .banner-dates {
+      background-image: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), 
+                        url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80');
+    }
+
+    .banner-nuts {
+      background-image: linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), 
+                        url('https://images.unsplash.com/photo-1594212094135-c4007bf3ae85?auto=format&fit=crop&w=800&q=80');
+    }
+
+    .banner-text {
+      text-align: right;
+      color: #1a1a1a;
+    }
+
+    .subtitle {
+      font-size: 22px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .discount {
+      font-size: 50px;
+      font-weight: 800;
+      color: #000;
+      line-height: 1.1;
+    }
+
+    .highlight {
+      color: #d9381e;
+    }
+
+    @media (max-width: 768px) {
+      .banner-container {
+        flex-direction: column;
+      }
+      .banner-card {
+        justify-content: center;
+        text-align: center;
+      }
+      .banner-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner-container">
+    
+    <!-- Sukkari Dates Banner -->
+    <div class="banner-card banner-dates">
+      <div class="banner-text">
+        <p class="subtitle">প্রতি কেজি সুক্কারি খেজুরে</p>
+        <p class="discount">২০০ টাকা</p>
+        <p class="discount highlight">ছাড়!</p>
+      </div>
+    </div>
+
+    <!-- Honey Nuts Banner -->
+    <div class="banner-card banner-nuts">
+      <div class="banner-text">
+        <p class="subtitle">এখন</p>
+        <p class="subtitle" style="color: #d9381e; font-weight: bold;">হানি নাটসে</p>
+        <p class="discount">১০%</p>
+        <p class="discount highlight">ছাড়!</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Kasemer Dokan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kasemer Dokan</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+                    <li><a href="checkout.html">Checkout</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin/login.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-user"></i>
+                <i class="fas fa-search"></i>
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>All Products</h1>
+            <p>Discover our wide range of quality products</p>
+        </div>
+    </section>
+
+    <section class="products-container container">
+        <aside class="filters">
+            <h3>Filters</h3>
+            <div class="filter-group">
+                <h4>Price Range</h4>
+                <input type="range" class="price-slider" min="0" max="1000" value="1000">
+                <div class="price-values">
+                    <span>$0</span>
+                    <span>$1000+</span>
+                </div>
+            </div>
+            <div class="filter-group">
+                <h4>Categories</h4>
+                <ul>
+                    <li><input type="checkbox"> Electronics</li>
+                    <li><input type="checkbox"> Computers</li>
+                    <li><input type="checkbox"> Fashion</li>
+                    <li><input type="checkbox"> Home & Garden</li>
+                </ul>
+            </div>
+            <div class="filter-group">
+                <h4>Brand</h4>
+                <ul>
+                    <li><input type="checkbox"> Apple</li>
+                    <li><input type="checkbox"> Samsung</li>
+                    <li><input type="checkbox"> Sony</li>
+                    <li><input type="checkbox"> Dell</li>
+                </ul>
+            </div>
+            <button class="btn btn-primary">Apply Filters</button>
+        </aside>
+        <main class="product-list">
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/phone/200/200" alt="Smartphone Pro X">
+                        <span class="badge">-20%</span>
+                    </div>
+                    <h3>Smartphone Pro X</h3>
+                    <p class="price"><span class="sale-price">$799.99</span> <span class="original-price">$999.99</span></p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(128)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Smartphone Pro X', 799.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/headphones/200/200" alt="Wireless Headphones">
+                    </div>
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">$249.99</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(92)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Wireless Headphones', 249.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/camera/200/200" alt="Camera Z300">
+                        <span class="badge sale-badge">New</span>
+                    </div>
+                    <h3>Camera Z300</h3>
+                    <p class="price">$599.99</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>(45)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Camera Z300', 599.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/console/200/200" alt="Gaming Console">
+                        <span class="badge">-15%</span>
+                    </div>
+                    <h3>Gaming Console</h3>
+                    <p class="price"><span class="sale-price">$499.99</span> <span class="original-price">$589.99</span></p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(203)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Gaming Console', 499.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/laptop/200/200" alt="Laptop EliteBook">
+                    </div>
+                    <h3>Laptop EliteBook</h3>
+                    <p class="price">$1,299.99</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(76)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Laptop EliteBook', 1299.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/wallet/200/200" alt="Leather Wallet">
+                    </div>
+                    <h3>Leather Wallet</h3>
+                    <p class="price">$79.99</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(51)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Leather Wallet', 79.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/watch/200/200" alt="Premium Watch">
+                    </div>
+                    <h3>Premium Watch</h3>
+                    <p class="price">$349.99</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(112)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Premium Watch', 349.99)">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://picsum.photos/seed/homhub/200/200" alt="Smart Home Hub">
+                    </div>
+                    <h3>Smart Home Hub</h3>
+                    <p class="price">$199.99</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(34)</span>
+                    </div>
+                    <button class="btn btn-add" onclick="addToCart('Smart Home Hub', 199.99)">Add to Cart</button>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Kasemer Dokan</h3>
+                    <p>Your one-stop shop for all your needs. Quality products, unbeatable prices.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kasemer Dokan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
